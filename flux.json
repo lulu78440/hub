@@ -1,0 +1,465 @@
+{
+ "genere": "2026-12-12T17:59:26.096247+00:00",
+ "actus": [
+  {
+   "titre": "Voici à quoi ressemble un vrai mini PC fabriqué en Europe",
+   "lien": "https://www.frandroid.com/produits-android/ordinateurs/pc-fixes/mini-pc/3363043_voici-a-quoi-ressemble-un-vrai-mini-pc-fabrique-en-europe",
+   "date": "2026-12-12T17:50:00+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "frandroid.com"
+  },
+  {
+   "titre": "Faille Ledger - Certains comptes Taproot doivent déménager",
+   "lien": "https://korben.info/ledger-faille-signature-applis-crypto.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-12T17:39:22+00:00",
+   "image": "https://korben.info/ledger-faille-signature-applis-crypto/ledger-faille-signature-applis-crypto-1.png",
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "korben.info"
+  },
+  {
+   "titre": "Reticulating Splines - Rejouer à SimCity 2000 sans le jeu",
+   "lien": "https://korben.info/reticulating-splines-simcity-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-12T17:13:57+00:00",
+   "image": "https://korben.info/reticulating-splines-simcity-2000/reticulating-splines-simcity-2000-1.jpg",
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "korben.info"
+  },
+  {
+   "titre": "En attendant Avengers: Doomsday, on vous résume Deadpool & Wolverine",
+   "lien": "https://www.numerama.com/pop-culture/2399357-en-attendant-avengers-doomsday-on-vous-resume-deadpool-wolverine.html",
+   "date": "2026-12-12T17:00:00+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "numerama.com"
+  },
+  {
+   "titre": "J’ai testé la Marshall Bromley 150 : une enceinte de soirée qui ne faiblit pas quand on monte le son",
+   "lien": "https://www.frandroid.com/marques/marshall/3314091_jai-teste-la-marshall-bromley-150-une-enceinte-de-soiree-qui-ne-faiblit-pas-quand-on-monte-le-son",
+   "date": "2026-12-12T17:00:00+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "frandroid.com"
+  },
+  {
+   "titre": "#FrandroidOffreMoi la Google Pixel Watch 5",
+   "lien": "https://www.frandroid.com/humanoid/concours/3362739_frandroidoffremoi-la-google-pixel-watch-5",
+   "date": "2026-12-12T16:43:37+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "frandroid.com"
+  },
+  {
+   "titre": "Ce chargeur pliable Belkin 2-en-1 est bradé à -38 % sur Amazon",
+   "lien": "https://www.frandroid.com/bons-plans/3357665_ce-chargeur-pliable-belkin-2-en-1-est-brade-a-38-sur-amazon",
+   "date": "2026-12-12T16:36:00+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "frandroid.com"
+  },
+  {
+   "titre": "Test de Warhammer 40,000 Dawn of War IV : l’Empereur protège, mais c’est quand même à vous de faire la micro-gestion",
+   "lien": "https://www.numerama.com/pop-culture/2396025-test-de-dawn-of-war-iv-lempereur-protege-linterface-un-peu-moins.html",
+   "date": "2026-12-12T16:02:00+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "numerama.com"
+  },
+  {
+   "titre": "Spyro: A Realm Beyond : où précommander le retour du dragon le plus mignon du jeu vidéo ?",
+   "lien": "https://www.numerama.com/pop-culture/2399625-spyro-a-realm-beyond-ou-precommander-le-retour-du-dragon-le-plus-mignon-du-jeu-video.html",
+   "date": "2026-12-12T15:45:00+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "numerama.com"
+  },
+  {
+   "titre": "Game Awards 2026, Avengers : Endgame Extended gratuit, le recap Pop Culture de la semaine",
+   "lien": "https://www.numerama.com/pop-culture/2399683-game-awards-2026-avengers-endgame-extended-gratuit-le-recap-pop-culture-de-la-semaine.html",
+   "date": "2026-12-12T15:30:00+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "numerama.com"
+  },
+  {
+   "titre": "Recharge en 36 secondes, l’ex-patron de VW dézingue les électriques chinoises et Ferrari admet s’être trompé sur la Luce : le récap Vroom de la semaine",
+   "lien": "https://www.numerama.com/vroom/2399695-recharge-en-36-secondes-lex-patron-de-vw-dezingue-les-electriques-chinoises-et-ferrari-admet-setre-trompe-sur-la-luce-le-recap-vroom-de-la-semaine.html",
+   "date": "2026-12-12T15:00:00+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "numerama.com"
+  },
+  {
+   "titre": "J’ai écouté le Sony MDR-3R : le casque du Walkman revient en version numérique",
+   "lien": "https://www.frandroid.com/marques/sony/3347631_jai-ecoute-le-sony-mdr-3r-le-casque-du-walkman-revient-en-version-numerique",
+   "date": "2026-12-12T15:00:00+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "frandroid.com"
+  },
+  {
+   "titre": "La loi introduisant la \"réparation résiliente\" après une catastrophe naturelle a été promulguée",
+   "lien": "https://www.franceinfo.fr/environnement/crise-climatique/la-loi-introduisant-la-reparation-resiliente-apres-une-catastrophe-naturelle-a-ete-promulguee_8326746.html#xtor=RSS-3-[lestitres]",
+   "date": "2026-12-12T17:51:40+00:00",
+   "image": "https://www.franceinfo.fr/pictures/nQuqmyvoaRQZQzrglVvngvbDGlQ/0x187:1800x1200/432x243/filters:format(jpg)/2026/12/12/6b1d897cb9379614936541.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "francetvinfo.fr"
+  },
+  {
+   "titre": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
+   "lien": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
+   "date": "2026-12-12T17:38:52+00:00",
+   "image": "https://www.franceinfo.fr/pictures/wt67NF8nVva8l4E9zr0xPMYNq_w/0x0:1200x675/432x243/filters:format(jpg)/2026/12/12/6b1d616749a4a413017542.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "francetvinfo.fr"
+  },
+  {
+   "titre": "Le ministère de l'Economie de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor",
+   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-economie-de-nouveau-victime-d-une-cyberattaque-cette-fois-a-la-direction-generale-du-tresor_8326923.html#xtor=RSS-3-[lestitres]",
+   "date": "2026-12-12T17:31:43+00:00",
+   "image": "https://www.franceinfo.fr/pictures/zAElxzE1ADPE7hK6Mw34Y0dtbKY/0x0:1024x576/432x243/filters:format(jpg)/2026/12/12/6b1d7fca1b446141013319.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "francetvinfo.fr"
+  },
+  {
+   "titre": "La direction générale du Trésor à son tour visée par une cyberattaque, annonce le ministère de l’économie",
+   "lien": "https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html",
+   "date": "2026-12-12T17:30:22+00:00",
+   "image": "https://img.lemde.fr/2025/10/03/250/0/3000/1500/644/322/60/0/91e11b7_upload-1-zomyvip8slgd-papier-404.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "lemonde.fr"
+  },
+  {
+   "titre": "\"Si on s'arrête maintenant, on n'a rien gagné\" : après trois mois de mobilisation, des lycéens déterminés à poursuivre la lutte",
+   "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-si-on-s-arrete-maintenant-on-n-a-rien-gagne-apres-trois-mois-de-mobilisation-des-lyceens-determines-a-poursuivre-la-lutte_8326881.html#xtor=RSS-3-[lestitres]",
+   "date": "2026-12-12T17:17:30+00:00",
+   "image": "https://www.franceinfo.fr/pictures/ltOejoIF0fGnJuW4mm-BEhowIIM/37x0:7709x4315/432x243/filters:format(jpg)/2026/12/12/6b1d815637f58916651247.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "francetvinfo.fr"
+  },
+  {
+   "titre": "Manifestation contre CNews : à Paris, plusieurs milliers de personnes demandent à l’Arcom de « débrancher » la chaîne de Vincent Bolloré",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/12/manifestation-contre-cnews-a-paris-plusieurs-milliers-de-personnes-demandent-a-l-arcom-de-debrancher-la-chaine-de-vincent-bollore_6821135_823449.html",
+   "date": "2026-12-12T17:02:19+00:00",
+   "image": "https://img.lemde.fr/2026/12/12/0/0/5500/2750/644/322/60/0/8d1c89c_ftp-1-emtqhqzfdzv9-2026-12-12t153709z-1089291325-rc2d6pabhefx-rtrmadp-3-france-media.JPG",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "lemonde.fr"
+  },
+  {
+   "titre": "Les 12 meilleurs livres de sciences à offrir pour Noël 2026",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/12/les-12-meilleurs-livres-de-sciences-a-offrir-pour-noel-2026_6821190_1650684.html",
+   "date": "2026-12-12T17:00:10+00:00",
+   "image": "https://img.lemde.fr/2026/12/09/0/0/1007/503/644/322/60/0/21edf76_upload-1-lf4wznjzh4w0-81ziyjhc5nl-sl1500.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "lemonde.fr"
+  },
+  {
+   "titre": "Entre le Maroc et l’Espagne, une inquiétante hostilité",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/12/entre-le-maroc-et-l-espagne-une-inquietante-hostilite_6821189_3210.html",
+   "date": "2026-12-12T16:47:57+00:00",
+   "image": "https://img.lemde.fr/2026/12/12/1022/0/4707/2353/644/322/60/0/7c8006e_upload-1-clmt8zx6j4w7-afp-20260922-c8yz8ea-v1-highres-spainmoroccopoliticsmigrationeu.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "lemonde.fr"
+  },
+  {
+   "titre": "A moins d’un an de la Coupe du monde de rugby, la surprenante éviction de William Servat du staff du XV de France",
+   "lien": "https://www.lemonde.fr/sport/article/2026/12/12/a-moins-d-un-an-de-la-coupe-du-monde-de-rugby-la-surprenante-eviction-de-william-servat-du-staff-du-xv-de-france_6821185_3242.html",
+   "date": "2026-12-12T16:24:48+00:00",
+   "image": "https://img.lemde.fr/2026/12/12/75/0/4487/2243/644/322/60/0/b9a9bb0_upload-1-uod44bdsz3vq-afp-20220709-32e46rg-v1-highres-rugbyujpnfra.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "lemonde.fr"
+  },
+  {
+   "titre": "\"Sans école, sans travail, la jeunesse se soulève\" : en Turquie, des milliers de personnes manifestent contre la pauvreté et pour la démocratie",
+   "lien": "https://www.franceinfo.fr/monde/turquie/sans-ecole-sans-travail-la-jeunesse-se-souleve-en-turquie-des-milliers-de-personnes-manifestent-contre-la-pauvrete-et-pour-la-democratie_8326821.html#xtor=RSS-3-[lestitres]",
+   "date": "2026-12-12T16:22:47+00:00",
+   "image": "https://www.franceinfo.fr/pictures/EBeHfTww61YMtu-QF2jVS7zIauM/0x125:1200x800/432x243/filters:format(jpg)/2026/12/12/6b1d6e2860d88817946946.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "francetvinfo.fr"
+  },
+  {
+   "titre": "Invitations à des meetings, participation à des émissions, échanges avec les équipes de campagne… Comment les partis politiques cherchent à séduire les influenceurs",
+   "lien": "https://www.franceinfo.fr/elections/invitations-a-des-meetings-participation-a-des-emissions-echanges-avec-les-equipes-de-campagne-comment-les-partis-politiques-cherchent-a-seduire-les-influenceurs-pour-la-presidentielle-2027_8323920.html#xtor=RSS-3-[lestitres]",
+   "date": "2026-12-12T15:43:40+00:00",
+   "image": "https://www.franceinfo.fr/pictures/cxl6cMNauvBOUPpgF70idrKcdcU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/10/6b1ae30e07003530147986.png",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "francetvinfo.fr"
+  },
+  {
+   "titre": "La piste raciste non retenue après la mort de Valentin à Nîmes, la victime déjà connue de la justice",
+   "lien": "https://www.franceinfo.fr/faits-divers/la-piste-raciste-non-retenue-apres-la-mort-de-valentin-a-nimes-la-victime-deja-connue-de-la-justice_8326788.html#xtor=RSS-3-[lestitres]",
+   "date": "2026-12-12T15:30:53+00:00",
+   "image": "https://www.franceinfo.fr/pictures/zdr7Nh2ybUrzR0rwaJJkhdP_zBA/432x243/filters:format(jpg)/2026/12/12/6b1d2975efa29207519220.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "francetvinfo.fr"
+  },
+  {
+   "titre": "Au Paraguay, Miguel Vázquez, le banquier détonnant de Ueno Bank, à l’origine d’un scandale politique",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/12/au-paraguay-miguel-vazquez-le-banquier-detonnant-de-ueno-bank-a-l-origine-d-un-scandale-politique_6821193_3210.html",
+   "date": "2026-12-12T17:47:10+00:00",
+   "image": "https://img.lemde.fr/2026/12/12/98/0/3840/1920/644/322/60/0/e51af32_upload-1-mmo5iile7gsd-capture-d-e-cran-2026-12-12-a-18-39-02-3.png",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "lemonde.fr"
+  },
+  {
+   "titre": "Antarctique : des explorateurs parcourent plus de 3 000 kilomètres en 80 jours",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-antarctique-des-explorateurs-parcourent-plus-de-3-000-kilom%C3%A8tres-en-80-jours",
+   "date": "2026-12-12T17:33:01+00:00",
+   "image": "https://s.france24.com/media/display/7d57ead8-f650-11f1-8086-af8654021c81/w:1024/p:16x9/FR-20261212-132335-132540-CS.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "Explosions en Serbie : le pays décrète trois jours de deuil national",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-explosions-en-serbie-le-pays-d%C3%A9cr%C3%A8te-trois-jours-de-deuil-national",
+   "date": "2026-12-12T17:30:45+00:00",
+   "image": "https://s.france24.com/media/display/823e82c4-f64f-11f1-833c-79671445f994/w:1024/p:16x9/FR-20261212-170344-170838-CS.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "Kenya : Nairobi pourrait manquer d'eau d'ici avril 2027",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-kenya-nairobi-pourrait-manquer-d-eau-d-ici-avril-2027",
+   "date": "2026-12-12T17:28:53+00:00",
+   "image": "https://s.france24.com/media/display/a69df514-f613-11f1-8df0-efe0e62d6892/w:1024/p:16x9/FR-20261211-214638-214830-CS.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "Éthiopie : Human Rights Watch documente de potentiels crimes de guerre au Tigré",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-%C3%A9thiopie-human-rights-watch-documente-de-potentiels-crimes-de-guerre-au-tigr%C3%A9",
+   "date": "2026-12-12T17:27:41+00:00",
+   "image": "https://s.france24.com/media/display/61279530-f613-11f1-bef6-af8654021c81/w:1024/p:16x9/FR-20261211-214454-214637-CS.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "Madagascar : l'ancien président Andry Rajoelina visé par une mise en accusation",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-madagascar-l-ancien-pr%C3%A9sident-andry-rajoelina-vis%C3%A9-par-une-mise-en-accusation",
+   "date": "2026-12-12T17:25:37+00:00",
+   "image": "https://s.france24.com/media/display/f9da0aa2-f612-11f1-af7b-79671445f994/w:1024/p:16x9/FR-20261211-214311-214453-CS.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "De retour en Espagne, Puigdemont appelle à relancer le mouvement indépendantiste catalan",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-de-retour-en-espagne-puigdemont-appelle-%C3%A0-relancer-le-mouvement-ind%C3%A9pendantiste-catalan",
+   "date": "2026-12-12T17:24:28+00:00",
+   "image": "https://s.france24.com/media/display/05118594-f64f-11f1-8466-250d84a13695/w:1024/p:16x9/FR-20261212-160559-160755-CS.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "Carles Puigdemont est \"toujours aussi déterminé à porter la Catalogne à l'indépendance\"",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-carles-puigdemont-est-toujours-aussi-d%C3%A9termin%C3%A9-%C3%A0-porter-la-catalogne-%C3%A0-l-ind%C3%A9pendance",
+   "date": "2026-12-12T17:23:30+00:00",
+   "image": "https://s.france24.com/media/display/bccd917e-f64e-11f1-8235-2733bb4eb9ba/w:1024/p:16x9/FR-20261212-150541-150839-CS.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "Explosions meurtrières en Serbie : ce que l'on sait",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-explosions-meurtri%C3%A8res-en-serbie-ce-que-l-on-sait",
+   "date": "2026-12-12T17:15:09+00:00",
+   "image": "https://s.france24.com/media/display/3b5974f0-f64e-11f1-ac9f-250d84a13695/w:1024/p:16x9/FR-20261212-150100-150540-CS.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "Décès de Ginette Kolinka : comment continuer de transmettre la mémoire de la Shoah ?",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/une-semaine-en-france/20261212-d%C3%A9c%C3%A8s-de-ginette-kolinka-comment-continuer-de-transmettre-la-m%C3%A9moire-de-la-shoah",
+   "date": "2026-12-12T16:49:43+00:00",
+   "image": "https://s.france24.com/media/display/7ef2295e-f64a-11f1-805a-efe0e62d6892/w:1024/p:16x9/Francais-2026-12-12T13-17-22-687Z-1.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "Entre le Maroc et l’Espagne, une inquiétante hostilité",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/12/entre-le-maroc-et-l-espagne-une-inquietante-hostilite_6821189_3210.html",
+   "date": "2026-12-12T16:47:57+00:00",
+   "image": "https://img.lemde.fr/2026/12/12/1022/0/4707/2353/644/322/60/0/7c8006e_upload-1-clmt8zx6j4w7-afp-20260922-c8yz8ea-v1-highres-spainmoroccopoliticsmigrationeu.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "lemonde.fr"
+  },
+  {
+   "titre": "Avec les « Panda bonds », le Brésil emprunte en yuans pour réduire sa dépendance aux Etats-Unis",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html",
+   "date": "2026-12-12T16:30:07+00:00",
+   "image": "https://img.lemde.fr/2025/07/14/546/0/5162/2581/644/322/60/0/51ba30f_upload-1-ordybqwkhya6-2025-05-13t130641z-585644480-rc2ygeaavaaa-rtrmadp-3-china-brazil.JPG",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "lemonde.fr"
+  },
+  {
+   "titre": "La PS1 en LEGO va pouvoir lire de vrais jeux PlayStation grâce à un projet Kickstarter",
+   "lien": "https://www.gamekult.com/actualite/la-ps1-en-lego-va-pouvoir-lire-de-vrais-jeux-playstation-grace-a-un-projet-kickstarter-3050873382.html",
+   "date": "2026-12-12T17:04:00+00:00",
+   "image": "https://cdn.gamekult.com/optim/images/news/30/3050873382/la-ps1-en-lego-va-pouvoir-lire-de-vrais-jeux-playstation-grace-a-un-projet-kickstarter-d400cbf3__930_300__0-67-680-286.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "gamekult.com"
+  },
+  {
+   "titre": "Quel est cet étrange journal découvert par les joueurs dans GTA 6 ? Le mystère s'épaissit",
+   "lien": "https://www.jeuxvideo.com/news/2119888/quel-est-cet-etrange-journal-decouvert-par-les-joueurs-dans-gta-6-le-mystere-s-epaissit.htm",
+   "date": "2026-12-12T16:15:09+00:00",
+   "image": "https://image.jeuxvideo.com/medias-lg/179699/1796987113-7905-card.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "jeuxvideo.com"
+  },
+  {
+   "titre": "Huîtres à la courge porte-bonheur DLC The Keepsake Sea : comment préparer ce hors-d'œuvre 3 étoiles ?",
+   "lien": "https://www.jeuxvideo.com/news/2120086/huitres-a-la-courge-porte-bonheur-dlc-the-keepsake-sea-comment-preparer-ce-hors-d-oeuvre-3-etoiles.htm",
+   "date": "2026-12-12T16:00:12+00:00",
+   "image": "https://image.jeuxvideo.com/medias-lg/179701/1797006945-6795-card.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "jeuxvideo.com"
+  },
+  {
+   "titre": "Ils me rendent fou ! Les PNJ de GTA 6 ne se laissent plus faire, et ça change complètement l'expérience",
+   "lien": "https://www.jeuxvideo.com/news/2120099/ils-me-rendent-fou-les-pnj-de-gta-6-ne-se-laissent-plus-faire-et-ca-change-completement-l-experience.htm",
+   "date": "2026-12-12T15:00:07+00:00",
+   "image": "https://image.jeuxvideo.com/medias-lg/179701/1797009520-946-card.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "jeuxvideo.com"
+  },
+  {
+   "titre": "L'univers de DOOM est si complexe que c'est un \"prétexte pour avoir des ennemis à abattre\"",
+   "lien": "https://www.gamekult.com/actualite/l-univers-de-doom-est-si-complexe-que-c-est-un-pretexte-pour-avoir-des-ennemis-a-abattre-3050873379.html",
+   "date": "2026-12-12T14:38:00+00:00",
+   "image": "https://cdn.gamekult.com/optim/images/news/30/3050873379/l-univers-de-doom-est-si-complexe-que-c-est-un-pretexte-pour-avoir-des-ennemis-a-abattre-25971b4f__930_300__0-578-2500-1383.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "gamekult.com"
+  },
+  {
+   "titre": "Mocassin d'eau GTA 6 : Où trouver cet animal à chasser pour Bret ?",
+   "lien": "https://www.jeuxvideo.com/news/2119685/mocassin-d-eau-gta-6-ou-trouver-cet-animal-a-chasser-pour-bret.htm",
+   "date": "2026-12-12T12:40:10+00:00",
+   "image": "https://image.jeuxvideo.com/medias-lg/179692/1796918338-7722-card.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "jeuxvideo.com"
+  },
+  {
+   "titre": "Game awards 2026 - Spyro A Realm Beyond montre de sa superbe et prendra son envol en avril 2027",
+   "lien": "https://www.gamekult.com/actualite/spyro-a-realm-beyond-montre-de-sa-superbe-et-prendra-son-envol-en-avril-2027-3050873504.html",
+   "date": "2026-12-12T12:11:00+00:00",
+   "image": "https://cdn.gamekult.com/optim/images/news/30/3050873504/spyro-a-realm-beyond-montre-de-sa-superbe-et-prendra-son-envol-en-avril-2027-06a4a083__930_300__0-253-1920-873.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "gamekult.com"
+  },
+  {
+   "titre": "PS5, Nintendo Switch 2 ou Xbox ? Quelle console acheter à Noël ? Toutes les infos à savoir selon les profils de joueurs",
+   "lien": "https://www.jeuxvideo.com/news/2119439/ps5-nintendo-switch-2-ou-xbox-quelle-console-acheter-a-noel-toutes-les-infos-a-savoir-selon-les-profils-de-joueurs.htm",
+   "date": "2026-12-12T11:50:09+00:00",
+   "image": "https://image.jeuxvideo.com/medias-lg/179691/1796914490-9952-card.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "jeuxvideo.com"
+  },
+  {
+   "titre": "Principe Alvino V1 GTA 6 : Où trouver cette moto ?",
+   "lien": "https://www.jeuxvideo.com/news/2119830/principe-alvino-v1-gta-6-ou-trouver-cette-moto.htm",
+   "date": "2026-12-12T10:20:10+00:00",
+   "image": "https://image.jeuxvideo.com/medias-lg/179698/1796982052-6040-card.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "jeuxvideo.com"
+  },
+  {
+   "titre": "Game awards 2026 - On sait enfin quand sortira Clutch, le jeu de course aux grosses ambitions narratives",
+   "lien": "https://www.gamekult.com/actualite/on-sait-enfin-quand-sortira-clutch-le-jeu-de-course-aux-grosses-ambitions-narratives-3050873502.html",
+   "date": "2026-12-12T10:10:00+00:00",
+   "image": "https://cdn.gamekult.com/optim/images/news/30/3050873502/on-sait-enfin-quand-sortira-clutch-le-jeu-de-course-aux-grosses-ambitions-narratives-130c46a2__930_300__282-1089-1395-1447.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "gamekult.com"
+  },
+  {
+   "titre": "Le secret caché dans les radios de GTA 6 : les joueurs à la recherche du mystère de Circoloco",
+   "lien": "https://www.jeuxvideo.com/news/2119869/le-secret-cache-dans-les-radios-de-gta-6-les-joueurs-a-la-recherche-du-mystere-de-circoloco.htm",
+   "date": "2026-12-12T09:30:07+00:00",
+   "image": "https://image.jeuxvideo.com/medias-lg/179699/1796986117-2254-card.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "jeuxvideo.com"
+  },
+  {
+   "titre": "Game and watch / game awards 2026 - Secret Level reviendra pour une seconde saison et adaptera Halo, Warcraft ou encore Little Nightmares",
+   "lien": "https://www.gamekult.com/actualite/secret-level-reviendra-pour-une-seconde-saison-et-adaptera-halo-warcraft-ou-encore-little-nightmares-3050873499.html",
+   "date": "2026-12-12T08:00:00+00:00",
+   "image": "https://cdn.gamekult.com/optim/images/news/30/3050873499/secret-level-reviendra-pour-une-seconde-saison-et-adaptera-halo-warcraft-ou-encore-little-nightmares-39fa60b6__930_300__0-112-1320-537.png",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "gamekult.com"
+  }
+ ],
+ "videos": [],
+ "sites": [
+  {
+   "nom": "Le hub",
+   "url": "https://lulu78440.github.io/hub/",
+   "ok": true,
+   "code": 200,
+   "ms": 145,
+   "depuis": "2026-10-23T23:54:11.495218+00:00"
+  },
+  {
+   "nom": "YouTube",
+   "url": "https://www.youtube.com/",
+   "ok": true,
+   "code": 200,
+   "ms": 192,
+   "depuis": "2026-10-23T23:54:11.495218+00:00"
+  },
+  {
+   "nom": "GitHub",
+   "url": "https://github.com/",
+   "ok": true,
+   "code": 200,
+   "ms": 113,
+   "depuis": "2026-11-08T12:05:03.942979+00:00"
+  }
+ ],
+ "erreurs": []
+}
