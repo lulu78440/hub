@@ -1,0 +1,465 @@
+{
+ "genere": "2026-12-19T11:04:41.038662+00:00",
+ "actus": [
+  {
+   "titre": "J’ai reconstitué mon arbre généalogique avec l’IA Claude : 700 ancêtres sur 14 générations retrouvés en une semaine",
+   "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3366089_jai-reconstitue-mon-arbre-genealogique-avec-lia-claude-700-ancetres-sur-14-generations-retrouves-en-une-semaine",
+   "date": "2026-12-19T11:01:00+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "frandroid.com"
+  },
+  {
+   "titre": "« Je ne prends pas cette décision à la légère » : accusée de « sabotage », Anthropic va brider davantage Claude pour freiner la course à l’IA, sauf dans ses propres laboratoires",
+   "lien": "https://www.numerama.com/cyberguerre/2404907-je-ne-prends-pas-cette-decision-a-la-legere-accusee-de-sabotage-anthropic-va-brider-davantage-claude-pour-freiner-la-course-a-lia-sauf-dans-ses-propres-laborat.html",
+   "date": "2026-12-19T11:00:00+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "numerama.com"
+  },
+  {
+   "titre": "Pour bien commencer 2027, cette banque en ligne vous offre jusqu’à 280 € à l’ouverture d’un compte",
+   "lien": "https://www.frandroid.com/bons-plans/3369161_pour-bien-commencer-2027-cette-banque-en-ligne-vous-offre-jusqua-280-e-a-louverture-dun-compte",
+   "date": "2026-12-19T10:28:00+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "frandroid.com"
+  },
+  {
+   "titre": "Rachat de SFR à 20,35 milliards d’euros : l’accord est signé, les 8 000 salariés obtiennent jusqu’à deux ans de garantie",
+   "lien": "https://www.frandroid.com/marques/3372173_rachat-de-sfr-a-2035-milliards-deuros-laccord-est-signe-les-8-000-salaries-obtiennent-jusqua-deux-ans-de-garantie",
+   "date": "2026-12-19T10:00:00+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "frandroid.com"
+  },
+  {
+   "titre": "« Il est temps que j’écrive quelque chose de compréhensible » : visé par un appel au boycott, le mathématicien d’Anthropic qui a démontré l’hypothèse de Riemann s’excuse",
+   "lien": "https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html",
+   "date": "2026-12-19T09:47:11+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "numerama.com"
+  },
+  {
+   "titre": "Sciences, histoire, cinéma : voici 5 BD documentaires incontournables à glisser sous le sapin",
+   "lien": "https://www.numerama.com/pop-culture/2401055-sciences-histoire-cinema-voici-5-bd-documentaires-incontournables-a-glisser-sous-le-sapin.html",
+   "date": "2026-12-19T09:00:00+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "numerama.com"
+  },
+  {
+   "titre": "Comment connecter ses décorations de Noël ? Notre guide pratique pour les automatiser",
+   "lien": "https://www.frandroid.com/produits-android/3364101_comment-connecter-ses-decorations-de-noel-notre-guide-pratique-pour-les-automatiser",
+   "date": "2026-12-19T09:00:00+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "frandroid.com"
+  },
+  {
+   "titre": "« Je ne sais pas combien de temps il nous reste » : un responsable de Google DeepMind démissionne et appelle à ralentir le développement de l’IA",
+   "lien": "https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html",
+   "date": "2026-12-19T08:55:31+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "numerama.com"
+  },
+  {
+   "titre": "Xgimi MoGo 4 : ce petit vidéoprojecteur sur batterie noté 8/10 perd 300 € en pack complet avant Noël",
+   "lien": "https://www.frandroid.com/bons-plans/3367635_xgimi-mogo-4-ce-petit-videoprojecteur-sur-batterie-note-8-10-perd-300-e-en-pack-complet-avant-noel",
+   "date": "2026-12-19T08:41:00+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "frandroid.com"
+  },
+  {
+   "titre": "ChatGPT peut désormais écouter, parler et voir en même temps : avec GPT-Live-1.2, il analyse ce que vous filmez en temps réel et intervient de lui-même",
+   "lien": "https://www.numerama.com/tech/2404857-chatgpt-peut-desormais-ecouter-parler-et-voir-en-meme-temps-avec-gpt-live-1-2-il-analyse-ce-que-vous-filmez-en-temps-reel-et-intervient-de-lui-meme.html",
+   "date": "2026-12-19T08:02:43+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "numerama.com"
+  },
+  {
+   "titre": "Vos conversations avec Muse peuvent servir à cibler vos publicités Facebook et Instagram, et c’est activé d’office pour les nouveaux",
+   "lien": "https://www.frandroid.com/marques/meta/3372147_vos-conversations-avec-muse-peuvent-servir-a-cibler-vos-publicites-facebook-et-instagram-et-cest-active-doffice-pour-les-nouveaux",
+   "date": "2026-12-19T08:00:00+00:00",
+   "image": null,
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "frandroid.com"
+  },
+  {
+   "titre": "Origami Studio est libre, mais pas encore dispo ailleurs que sous Mac",
+   "lien": "https://korben.info/origami-studio-open-source.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "date": "2026-12-19T07:30:08+00:00",
+   "image": "https://korben.info/origami-studio-open-source/origami-studio-open-source-1.jpg",
+   "cat": "TECH & IA",
+   "couleur": "var(--cyan)",
+   "source": "korben.info"
+  },
+  {
+   "titre": "Restitution d'œuvres spoliées pendant la guerre : Ines Rotermund-Reynard enquête pour le musée d'Orsay dans les sombres coulisses de l'histoire de l'art",
+   "lien": "https://www.franceinfo.fr/culture/arts-expos/musee-orsay/restitution-d-uvres-spoliees-pendant-la-guerre-ines-rotermund-reynard-enquete-pour-le-musee-d-orsay-dans-les-sombres-coulisses-de-l-histoire-de-l-art_8330166.html#xtor=RSS-3-[lestitres]",
+   "date": "2026-12-19T10:56:13+00:00",
+   "image": "https://www.franceinfo.fr/pictures/rTawdGlaJS14-RhtVpBQDcc1exU/0x0:3944x2219/432x243/filters:format(jpg)/2026/12/15/6b215deae7065236350157.png",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "francetvinfo.fr"
+  },
+  {
+   "titre": "Un incendie sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, quatre personnes légèrement blessées",
+   "lien": "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-[lestitres]",
+   "date": "2026-12-19T10:51:52+00:00",
+   "image": "https://www.franceinfo.fr/pictures/JBfyXVSeSGYUdIreDu6TP2hAc6w/0x0:5392x3033/432x243/filters:format(jpg)/2026/12/19/6b264c59838c5014623229.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "francetvinfo.fr"
+  },
+  {
+   "titre": "Un militaire américain reconnu coupable pour des paris sur la chute de Nicolas Maduro",
+   "lien": "https://www.franceinfo.fr/monde/venezuela/un-militaire-americain-reconnu-coupable-pour-des-paris-sur-la-chute-de-nicolas-maduro_8336382.html#xtor=RSS-3-[lestitres]",
+   "date": "2026-12-19T10:42:38+00:00",
+   "image": "https://www.franceinfo.fr/pictures/CDU7SnIYMliqNNN3h7bmGvic2R0/0x11:1024x587/432x243/filters:format(jpg)/2026/12/19/6b265f26d74d3886271112.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "francetvinfo.fr"
+  },
+  {
+   "titre": "Ce que l’on sait sur l’incendie qui a touché un site industriel de Safran classé Seveso à Molsheim",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/19/un-incendie-en-cours-sur-le-site-industriel-de-safran-classe-seveso-a-molsheim-trois-blesses-legers-selon-la-prefecture_6823408_3224.html",
+   "date": "2026-12-19T10:31:38+00:00",
+   "image": "https://img.lemde.fr/2024/10/24/115/0/2250/1125/644/322/60/0/198b376_1729771573618-frame-121.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "lemonde.fr"
+  },
+  {
+   "titre": "Un budget 2027 adopté, mais un compromis introuvable",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/19/un-budget-2027-adopte-mais-un-compromis-introuvable_6823407_3232.html",
+   "date": "2026-12-19T10:30:10+00:00",
+   "image": "https://img.lemde.fr/2026/12/19/756/0/9075/4537/644/322/60/0/3071504_upload-1-ixyri7jn0tpj-afp-20261218-hl-xbouzas-3425116-v1-highres-francepoliticsnationalassemblynoconf.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "lemonde.fr"
+  },
+  {
+   "titre": "Plusieurs membres d'une même famille tués dans une frappe israélienne à Gaza",
+   "lien": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/plusieurs-membres-d-une-meme-famille-tues-dans-une-frappe-israelienne-a-gaza_8336367.html#xtor=RSS-3-[lestitres]",
+   "date": "2026-12-19T10:27:15+00:00",
+   "image": "https://www.franceinfo.fr/pictures/7ufEs7Uq0S8nmRQimcxfe_Bj8nc/0x0:1024x576/432x243/filters:format(jpg)/2026/12/19/6b265b35ed830007744131.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "francetvinfo.fr"
+  },
+  {
+   "titre": "Le groupe sud-coréen BTS rend hommage au cuisinier chinois tué dans le métro de New York",
+   "lien": "https://www.franceinfo.fr/culture/musique/le-groupe-sud-coreen-bts-rend-hommage-au-cuisinier-chinois-tue-dans-le-metro-de-new-york_8336319.html#xtor=RSS-3-[lestitres]",
+   "date": "2026-12-19T10:10:07+00:00",
+   "image": "https://www.franceinfo.fr/pictures/gI9FfGxp9G8i8vv7I37wIEklydU/0x42:3500x2010/432x243/filters:format(jpg)/2026/12/19/6b2652b11b890031714750.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "francetvinfo.fr"
+  },
+  {
+   "titre": "Mobilisation du 19 décembre : la CGT \"n'appelle pas\" à rejoindre le rassemblement parisien",
+   "lien": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]",
+   "date": "2026-12-19T09:34:14+00:00",
+   "image": "https://www.franceinfo.fr/pictures/rz67oRPdjCf4b3sKdcrDX6BQRjA/0x390:7495x4606/432x243/filters:format(jpg)/2026/12/18/6b250d73a533b673417195.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "francetvinfo.fr"
+  },
+  {
+   "titre": "Bouygues Telecom, Iliad, Orange et Altice signent un \"accord engageant\" en vue de la vente de SFR, toujours soumise à autorisation",
+   "lien": "https://www.franceinfo.fr/economie/telecom/rachat-de-sfr/bouygues-telecom-iliad-orange-et-altice-signent-un-accord-engageant-en-vue-de-la-vente-de-sfr-toujours-soumise-a-autorisation_8336298.html#xtor=RSS-3-[lestitres]",
+   "date": "2026-12-19T09:14:55+00:00",
+   "image": "https://www.franceinfo.fr/pictures/jWroHoxkS4_ZMnEh1v3ElH101b4/0x30:1200x705/432x243/filters:format(jpg)/2026/12/19/6b264a50f266c927663059.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "francetvinfo.fr"
+  },
+  {
+   "titre": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
+   "date": "2026-12-19T09:10:24+00:00",
+   "image": "https://img.lemde.fr/2026/12/19/363/0/4032/2016/644/322/60/0/f02507e_upload-1-9hyycvesmg59-afp-20260918-c8p989e-v1-highres-ustraveleconomyaircraft.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "lemonde.fr"
+  },
+  {
+   "titre": "« Marshall Rosenberg, le père de la communication non violente, disait que, “dans la vie, on a le choix entre être heureux et avoir raison”. Faut y penser quand on est à table ! »",
+   "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/marshall-rosenberg-le-pere-de-la-communication-non-violente-disait-que-dans-la-vie-on-a-le-choix-entre-etre-heureux-et-avoir-raison-faut-y-penser-quand-on-est-a-table_6823399_4500055.html",
+   "date": "2026-12-19T09:00:07+00:00",
+   "image": "https://img.lemde.fr/2026/12/17/32/0/3374/1687/644/322/60/0/5b40a16_upload-1-4hoflkrknbtr-lmy26t04-2e8ypdx.jpg",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "lemonde.fr"
+  },
+  {
+   "titre": "Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html",
+   "date": "2026-12-19T08:54:10+00:00",
+   "image": "https://img.lemde.fr/2026/06/06/236/0/3376/1688/644/322/60/0/948c44c_ftp-1-ctlvdsz3sftz-2026-06-06t225552z-1492747554-rc2dchatext6-rtrmadp-3-france-telcos-m-a.JPG",
+   "cat": "FRANCE",
+   "couleur": "var(--violet)",
+   "source": "lemonde.fr"
+  },
+  {
+   "titre": "Au G20 de Miami, Vladimir Poutine défend sa guerre en Ukraine",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-au-g20-de-miami-vladimir-poutine-d%C3%A9fend-sa-guerre-en-ukraine",
+   "date": "2026-12-19T10:48:08+00:00",
+   "image": "https://s.france24.com/media/display/6cb2387a-fb99-11f1-beaf-c96e65c7c051/w:1024/p:16x9/capture-3363fe4f.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "Guerre d’Indochine : 80 ans après, retour sur un conflit oublié",
+   "lien": "https://www.france24.com/fr/asie-pacifique/20261219-guerre-indochine-conflit-oublie-80-ans-vietnam-histoire",
+   "date": "2026-12-19T10:35:20+00:00",
+   "image": "https://s.france24.com/media/display/6da41f00-f874-11f1-af08-b3c1d9c15282/w:1024/p:16x9/AP500830023.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "La France signe un exploit en éliminant la Norvège en demi-finales de l’Euro",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261219-la-france-signe-un-exploit-en-%C3%A9liminant-la-norv%C3%A8ge-en-demi-finales-de-l-euro",
+   "date": "2026-12-19T10:26:28+00:00",
+   "image": "https://s.france24.com/media/display/40508b2c-fb4b-11f1-a318-b345180e84f4/w:1024/p:16x9/AFP-20261218-E2YN9GH-v2-MidRes-TopshotHandballEuroWomenNorFra.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "La France signe un exploit en éliminant la Norvège en demi-finales de l’Euro",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-la-france-signe-un-exploit-en-%C3%A9liminant-la-norv%C3%A8ge-en-demi-finales-de-l-euro",
+   "date": "2026-12-19T10:26:00+00:00",
+   "image": "https://s.france24.com/media/display/9c44225a-e41e-11ee-a4f4-005056a97e36/w:1024/p:16x9/DN178266-A-01-20240311_01.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "Meurtre du patron d’UnitedHealthcare : Luigi Mangione condamné à 35 ans de prison",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-meurtre-du-patron-d-unitedhealthcare-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison",
+   "date": "2026-12-19T10:20:58+00:00",
+   "image": "https://s.france24.com/media/display/c9518b5c-fb95-11f1-adba-93f4f5b28d02/w:1024/p:16x9/AP26352799330074.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "Mobilisation du 19 décembre : qui se cache derrière les appels aux blocages ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-mobilisation-du-19-d%C3%A9cembre-qui-se-cache-derri%C3%A8re-les-appels-aux-blocages",
+   "date": "2026-12-19T10:16:14+00:00",
+   "image": "https://s.france24.com/media/display/d1ab1524-fb91-11f1-abc1-216aed18483f/w:1024/p:16x9/FR-20261219-100342-100532-CS.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "Mobilisation du 19 décembre : les commerçants redoutent de nouveaux débordements",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-mobilisation-du-19-d%C3%A9cembre-les-commer%C3%A7ants-redoutent-de-nouveaux-d%C3%A9bordements",
+   "date": "2026-12-19T10:12:58+00:00",
+   "image": "https://s.france24.com/media/display/232e6262-fb91-11f1-a838-c96e65c7c051/w:1024/p:16x9/FR-20261219-100139-100326-CS.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "Au Liban, Byblos se pare de lumières pour célébrer Noël",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-au-liban-byblos-se-pare-de-lumi%C3%A8res-pour-c%C3%A9l%C3%A9brer-no%C3%ABl",
+   "date": "2026-12-19T10:07:33+00:00",
+   "image": "https://s.france24.com/media/display/6cd7c300-fb90-11f1-8b50-b345180e84f4/w:1024/p:16x9/FR-20261219-091603-091831-CS.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "Liban : le mandat de la FINUL prolongé en 2027 faute d’accord sur sa succession",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-liban-le-mandat-de-la-finul-prolong%C3%A9-en-2027-faute-d-accord-sur-sa-succession",
+   "date": "2026-12-19T10:06:08+00:00",
+   "image": "https://s.france24.com/media/display/f0de4fb2-fb8f-11f1-99be-93f4f5b28d02/w:1024/p:16x9/FR-20261219-091259-091432-CS.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "Gaza : Eisenkot exclut un retrait israélien dans \"un avenir proche\"",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche",
+   "date": "2026-12-19T10:02:55+00:00",
+   "image": "https://s.france24.com/media/display/58047bca-fb96-11f1-8859-93f4f5b28d02/w:1024/p:16x9/AP26351357072214.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "Meurtre d'un patron d'assurance américain : Luigi Mangione condamné à plus de 35 ans de prison",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-meurtre-d-un-patron-d-assurance-am%C3%A9ricain-luigi-mangione-condamn%C3%A9-%C3%A0-plus-de-35-ans-de-prison",
+   "date": "2026-12-19T10:01:04+00:00",
+   "image": "https://s.france24.com/media/display/f857cc4a-fb95-11f1-866b-216aed18483f/w:1024/p:16x9/AP26352775347960.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "France : le budget 2027 définitivement adopté après sept recours au 49.3",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-apr%C3%A8s-sept-recours-au-49-3",
+   "date": "2026-12-19T09:59:21+00:00",
+   "image": "https://s.france24.com/media/display/af131bc2-fb8e-11f1-b6f8-93f4f5b28d02/w:1024/p:16x9/FR-20261219-090408-090605-CS.jpg",
+   "cat": "MONDE",
+   "couleur": "#ff7a8a",
+   "source": "france24.com"
+  },
+  {
+   "titre": "Game and watch - Tous les costumes du film Resident Evil ont été achetés par une seule personne, et ça pose problème",
+   "lien": "https://www.gamekult.com/actualite/tous-les-costumes-du-film-resident-evil-ont-ete-achetes-par-une-seule-personne-et-ca-pose-probleme-3050873524.html",
+   "date": "2026-12-19T10:08:00+00:00",
+   "image": "https://cdn.gamekult.com/optim/images/news/30/3050873524/tous-les-costumes-du-film-resident-evil-ont-ete-achetes-par-une-seule-personne-et-ca-pose-probleme-15398586__930_300__0-107-1101-462.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "gamekult.com"
+  },
+  {
+   "titre": "Il y a plus de 20 ans, une génération entière a bâti sa culture musicale grâce aux jeux vidéo : retour sur le phénomène oublié des jeux musicaux",
+   "lien": "https://www.jeuxvideo.com/news/2117542/il-y-a-plus-de-20-ans-une-generation-entiere-a-bati-sa-culture-musicale-grace-aux-jeux-video-retour-sur-le-phenomene-oublie-des-jeux-musicaux.htm",
+   "date": "2026-12-19T09:30:07+00:00",
+   "image": "https://image.jeuxvideo.com/medias-lg/179752/1797517311-5126-card.jpeg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "jeuxvideo.com"
+  },
+  {
+   "titre": "De plus en plus de jeux PS3 deviennent illisibles et on ne peut pas y faire grand-chose",
+   "lien": "https://www.gamekult.com/actualite/de-plus-en-plus-de-jeux-ps3-deviennent-illisibles-et-on-ne-peut-pas-y-faire-grand-chose-3050873522.html",
+   "date": "2026-12-19T08:05:00+00:00",
+   "image": "https://cdn.gamekult.com/optim/images/news/30/3050873522/de-plus-en-plus-de-jeux-ps3-deviennent-illisibles-et-on-ne-peut-pas-y-faire-grand-chose-bb20b332__930_300__0-81-640-287.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "gamekult.com"
+  },
+  {
+   "titre": "Mémoire cash - Derrière ses personnages anguleux, Street Fighter EX cachait une mécanique chirurgicale",
+   "lien": "https://www.gamekult.com/actualite/derriere-ses-personnages-anguleux-street-fighter-ex-cachait-une-mecanique-chirurgicale-3050867568.html",
+   "date": "2026-12-19T08:00:00+00:00",
+   "image": "https://cdn.gamekult.com/optim/images/news/30/3050867568/street-fighter-ex-le-passage-a-la-3d-dans-la-douleur-pour-capcom-5dcad928__930_300__0-0-2800-905.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "gamekult.com"
+  },
+  {
+   "titre": "Finir un jeu vous fatigue et vous changez constamment de titre ? Voici la solution que j'ai trouvé",
+   "lien": "https://www.jeuxvideo.com/news/2120898/finir-un-jeu-vous-fatigue-et-vous-changez-constamment-de-titre-voici-la-solution-que-j-ai-trouve.htm",
+   "date": "2026-12-19T07:40:08+00:00",
+   "image": "https://image.jeuxvideo.com/medias-lg/179751/1797513947-5852-card.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "jeuxvideo.com"
+  },
+  {
+   "titre": "Mémoire cash - Kid Icarus, petit ange oublié trop tôt dans l'ombre de Metroid",
+   "lien": "https://www.gamekult.com/actualite/kid-icarus-petit-ange-oublie-trop-tot-dans-l-ombre-de-metroid-3050873577.html",
+   "date": "2026-12-19T05:00:00+00:00",
+   "image": "https://cdn.gamekult.com/optim/images/news/30/3050873577/kid-icarus-petit-ange-oublie-trop-tot-1095ab5b__930_300__0-340-1200-727.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "gamekult.com"
+  },
+  {
+   "titre": "Les joueurs de 2026 incapables d'avancer dans Professeur Layton : le studio réagit et modifie son jeu",
+   "lien": "https://www.jeuxvideo.com/news/2121024/les-joueurs-de-2026-incapables-d-avancer-dans-professeur-layton-le-studio-reagit-et-modifie-son-jeu.htm",
+   "date": "2026-12-18T21:20:12+00:00",
+   "image": "https://image.jeuxvideo.com/medias-lg/179760/1797597732-148-card.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "jeuxvideo.com"
+  },
+  {
+   "titre": "Les jeux en soldes Steam que je vous recommande vivement",
+   "lien": "https://www.jeuxvideo.com/news/2121049/les-jeux-en-soldes-steam-que-je-vous-recommande-vivement.htm",
+   "date": "2026-12-18T20:40:07+00:00",
+   "image": "https://image.jeuxvideo.com/medias-lg/179760/1797600120-8304-card.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "jeuxvideo.com"
+  },
+  {
+   "titre": "Final Fantasy : une licence de vieux ? Les chiffres sur l'âge des joueurs révèlent un problème à l'aube des 40 ans de la série",
+   "lien": "https://www.jeuxvideo.com/news/2121003/final-fantasy-une-licence-de-vieux-les-chiffres-sur-l-age-des-joueurs-revelent-un-probleme-a-l-aube-des-40-ans-de-la-serie.htm",
+   "date": "2026-12-18T19:10:06+00:00",
+   "image": "https://image.jeuxvideo.com/medias-lg/179759/1797589924-5714-card.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "jeuxvideo.com"
+  },
+  {
+   "titre": "Xbox : de nouveaux patrons à la tête d'Halo",
+   "lien": "https://www.gamekult.com/actualite/xbox-de-nouveaux-patrons-a-la-tete-d-halo-3050873592.html",
+   "date": "2026-12-18T18:19:00+00:00",
+   "image": "https://cdn.gamekult.com/optim/images/news/30/3050873592/xbox-de-nouveaux-patrons-a-la-tete-d-halo-034e3c8f__930_300__0-93-1920-713.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "gamekult.com"
+  },
+  {
+   "titre": "Noté 17/20 et nommé pour les meilleures musiques de l'année, ce jeu récent profite désormais d'une démo gratuite qu'il faut absolument essayer",
+   "lien": "https://www.jeuxvideo.com/news/2120979/note-17-20-et-nomme-pour-les-meilleures-musiques-de-l-annee-ce-jeu-recent-profite-desormais-d-une-demo-gratuite-qu-il-faut-absolument-essayer.htm",
+   "date": "2026-12-18T17:45:12+00:00",
+   "image": "https://image.jeuxvideo.com/medias-lg/179760/1797602038-5710-card.jpeg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "jeuxvideo.com"
+  },
+  {
+   "titre": "« Refuser aura des conséquences » : chez Paradox, l'IA générative est désormais obligatoire",
+   "lien": "https://www.gamekult.com/actualite/refuser-aura-des-consequences-chez-paradox-l-ia-generative-est-desormais-obligatoire-3050873588.html",
+   "date": "2026-12-18T17:03:00+00:00",
+   "image": "https://cdn.gamekult.com/optim/images/news/30/3050873588/refuser-aura-des-consequences-chez-paradox-l-ia-generative-est-desormais-obligatoire-fef1d274__930_300__0-93-1920-713.jpg",
+   "cat": "JEUX VIDÉO",
+   "couleur": "var(--amber)",
+   "source": "gamekult.com"
+  }
+ ],
+ "videos": [],
+ "sites": [
+  {
+   "nom": "Le hub",
+   "url": "https://lulu78440.github.io/hub/",
+   "ok": true,
+   "code": 200,
+   "ms": 301,
+   "depuis": "2026-10-23T23:54:11.495218+00:00"
+  },
+  {
+   "nom": "YouTube",
+   "url": "https://www.youtube.com/",
+   "ok": true,
+   "code": 200,
+   "ms": 138,
+   "depuis": "2026-10-23T23:54:11.495218+00:00"
+  },
+  {
+   "nom": "GitHub",
+   "url": "https://github.com/",
+   "ok": true,
+   "code": 200,
+   "ms": 222,
+   "depuis": "2026-11-08T12:05:03.942979+00:00"
+  }
+ ],
+ "erreurs": []
+}
